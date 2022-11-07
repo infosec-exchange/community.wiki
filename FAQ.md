@@ -1,1 +1,1 @@
-## Infosec.Exchange FAQ
+## How to get an RSS feed of your Mastodon timeline
