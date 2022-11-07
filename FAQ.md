@@ -48,3 +48,19 @@ To create a verified Keybase link on Mastodon, you just need to link to an HTML 
 1. Use that link as your Keybase link in your Mastodon profile.
 
 A bit hack-y … but it works!
+
+## How private are direct messages on Mastodon / Infosec.Exchange?
+
+I heard that DMs are public or are accessible to admins in Mastodon. What gives?
+
+### Are there DMs on Mastodon?
+
+Twitter includes the concept of Direct Messages (DMs) which effectively created a separate and non-public channel for discussion.
+
+Mastodon doesn't have the same concept of direct messages. However, in Mastodon, [messages can be set to private](https://wiki.infosec.exchange/doku.php?id=faqs:send_private_message) so that the only the accounts tagged in the message can see them.
+
+### How private is private?
+
+A Mastodon private post is like a whispered conversation in public: it's likely that only the intended recipient will get your message, but Mastodon private messages are not suitable for conversations which must remain strictly confidential.
+
+It is true that a bored server admin that hosts one of the recipients of the private message could search the database to find the private message. However, this is not different than most other services, including Twitter.
